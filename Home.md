@@ -1,4 +1,4 @@
-This is a gem project that aim to solve some issue common to many ruby on rails web apps
+This is a gem project that aim to solve some semantic issue common to many ruby on rails web apps
 
 	1. Add semantic to the web
 	2. Be able to find semanticaly similar or different object from thousands objects
