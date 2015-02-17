@@ -30,4 +30,4 @@ This is a gem project that aim to solve some semantic issue common to many ruby 
 	For example, steps in a recipes are dependant of their ingredient.
 
 	Finally, I create another model that is used to mimic the graph database structure. For each model of a type, it generate the difference and stock it in a field.
-	That field as to be populate with previous calculation, that speed up the access of data significantly. For a small set of recipes, it is a 20 folds gains.
+	That field as to be populate with previous calculation, that speed up the access of data significantly (1000 folds).
